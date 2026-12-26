@@ -6,7 +6,7 @@ Run [ComfyUI](https://github.com/comfyanonymous/ComfyUI) workflows as a serverle
 
 ---
 
-[![RunPod](https://api.runpod.io/badge/runpod-workers/worker-comfyui)](https://www.runpod.io/console/hub/runpod-workers/worker-comfyui)
+[![Runpod](https://api.runpod.io/badge/runpod-workers/worker-comfyui)](https://www.runpod.io/console/hub/runpod-workers/worker-comfyui)
 
 ---
 
@@ -27,7 +27,7 @@ This worker comes with the **FLUX.1-dev-fp8** (`flux1-dev-fp8.safetensors`) mode
 1. Export your workflow from ComfyUI using `Comfy > File > Export` (**not** `Export (API)`)
 2. Upload to [comfy.getrunpod.io](https://comfy.getrunpod.io) - It analyzes your workflow
 3. Get a custom GitHub repository with everything configured
-4. Deploy using RunPod's GitHub integration
+4. Deploy using Runpod's GitHub integration
 
 **See the full guide:** [ComfyUI-to-API](https://docs.runpod.io/community-solutions/comfyui-to-api/overview)
 
@@ -50,7 +50,7 @@ The worker accepts the following input parameters:
 | `comfy_org_api_key` | `string` | `None`  | No       | Optional Comfy.org API key for ComfyUI API Nodes. Overrides the `COMFY_ORG_API_KEY` environment variable if set.                                                                                                                               |
 
 > [!NOTE]
-> The `input.images` array has specific size constraints based on RunPod API limits (10MB for `/run`, 20MB for `/runsync`). See the main [README.md](https://github.com/runpod-workers/worker-comfyui#inputimages) for details.
+> The `input.images` array has specific size constraints based on Runpod API limits (10MB for `/run`, 20MB for `/runsync`). See the main [README.md](https://github.com/runpod-workers/worker-comfyui#inputimages) for details.
 
 ### Example Request
 
